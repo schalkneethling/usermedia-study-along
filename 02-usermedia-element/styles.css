@@ -1,0 +1,68 @@
+@property --space {
+  inherits: true;
+  initial-value: 16px;
+  syntax: "<length>";
+}
+
+@property --accent {
+  inherits: true;
+  initial-value: #0b5d63;
+  syntax: "<color>";
+}
+
+:root {
+  --space: 1rem;
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  margin-inline: auto;
+  max-inline-size: 48rem;
+  padding: var(--space);
+}
+
+form,
+.controls {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(var(--space) / 2);
+  margin-block-end: var(--space);
+}
+
+button,
+select {
+  font: inherit;
+  min-block-size: 2.75rem;
+  padding-inline: var(--space);
+}
+
+button:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+output {
+  display: block;
+  margin-block-end: var(--space);
+  min-block-size: 1.5em;
+}
+
+figure {
+  margin: 0;
+  margin-block-end: var(--space);
+}
+
+video {
+  background: #000;
+  block-size: auto;
+  display: block;
+  inline-size: 100%;
+}

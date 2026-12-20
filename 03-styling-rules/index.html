@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Styling the usermedia element</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Styling the usermedia element</h1>
+    <p>Pick one declaration for the element, press it, and compare what you see with what you predicted.</p>
+
+    <label for="declaration">Declaration</label>
+    <select id="declaration">
+        <option value="">No author styles</option>
+        <option value="faded">opacity: 0.5</option>
+        <option value="scaled">transform: scale(0.5)</option>
+        <option value="blurred">filter: blur(2px)</option>
+        <option value="low-contrast">color: #777; background-color: #888</option>
+        <option value="see-through">background-color: transparent</option>
+        <option value="tiny">font-size: 6px</option>
+        <option value="short">block-size: 10px</option>
+        <option value="spaced">letter-spacing: 1em</option>
+        <option value="round">border-radius: 999px</option>
+        <option value="cursorless">cursor: none</option>
+        <option value="wide">inline-size: 2000px</option>
+    </select>
+
+    <div class="controls">
+      <usermedia id="capture">Not supported in this browser.</usermedia>
+      <button type="button" id="press-by-script">Press it from script</button>
+    </div>
+
+    <dl>
+      <dt>Last press</dt>
+      <dd><output id="last-press">Not pressed yet.</output></dd>
+    </dl>
+  </main>
+</body>
+</html>

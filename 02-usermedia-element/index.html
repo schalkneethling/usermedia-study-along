@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The usermedia element</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+  <main>
+    <h1>The usermedia element</h1>
+
+    <div class="controls">
+      <usermedia id="capture">
+        <button type="button" id="fallback">Start camera</button>
+      </usermedia>
+      <button type="button" id="stop" disabled>Stop camera</button>
+    </div>
+
+    <output id="status"></output>
+
+    <figure id="preview">
+      <figcaption>Preview</figcaption>
+    </figure>
+
+    <section aria-labelledby="tracks-heading">
+      <h2 id="tracks-heading">Tracks</h2>
+      <ul id="tracks" aria-labelledby="tracks-heading"></ul>
+    </section>
+  </main>
+</body>
+</html>

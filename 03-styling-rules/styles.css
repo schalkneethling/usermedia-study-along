@@ -1,0 +1,103 @@
+@property --space {
+  inherits: true;
+  initial-value: 16px;
+  syntax: "<length>";
+}
+
+:root {
+  --space: 1rem;
+  background-color: #fff;
+  color: #000;
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  margin-inline: auto;
+  max-inline-size: 48rem;
+  padding: var(--space);
+}
+
+label {
+  display: block;
+}
+
+/* A column, so the element's inline size is never shrunk to fit a row. */
+.controls {
+  align-items: start;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--space) / 2);
+  margin-block: var(--space);
+}
+
+dl {
+  display: grid;
+  gap: calc(var(--space) / 4) var(--space);
+  grid-template-columns: max-content 1fr;
+  margin: 0;
+  margin-block-start: calc(var(--space) / 2);
+}
+
+dd {
+  margin: 0;
+}
+
+button,
+select {
+  font: inherit;
+  min-block-size: 2.75rem;
+  padding-inline: var(--space);
+}
+
+/* One declaration per class, so each outcome has a single cause. */
+
+usermedia.faded {
+  opacity: 0.5;
+}
+
+usermedia.scaled {
+  transform: scale(0.5);
+}
+
+usermedia.blurred {
+  filter: blur(2px);
+}
+
+usermedia.low-contrast {
+  background-color: #888;
+  color: #777;
+}
+
+usermedia.see-through {
+  background-color: transparent;
+}
+
+usermedia.tiny {
+  font-size: 6px;
+}
+
+usermedia.short {
+  block-size: 10px;
+}
+
+usermedia.spaced {
+  letter-spacing: 1em;
+}
+
+usermedia.round {
+  border-radius: 999px;
+}
+
+usermedia.cursorless {
+  cursor: none;
+}
+
+usermedia.wide {
+  inline-size: 2000px;
+}
